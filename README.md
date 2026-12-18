@@ -21,7 +21,7 @@ Ressources et outils de gestion pour les systèmes PlayStation.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+🚧 Le logiciel n’est pas encore implémenté dans ce dépôt. Le [tutoriel PCSX2](TUTORIEL.md) fournit toutefois un parcours pratique et sourcé pour configurer l’émulation PS2 sans inclure ni redistribuer de fichiers propriétaires. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
 
 ## Classement et suivi
 
