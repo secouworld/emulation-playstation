@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "duckstation",
+    "nom": "DuckStation",
+    "famille": "PlayStation",
+    "site": "https://www.duckstation.org/",
+    "depot": "https://github.com/stenzek/duckstation",
+    "licence": "Voir la licence actuelle du dépôt (a évolué)",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "PlayStation 1"
+  },
+  {
+    "slug": "pcsx-redux",
+    "nom": "PCSX-Redux",
+    "famille": "PlayStation",
+    "site": "https://github.com/grumpycoders/pcsx-redux",
+    "depot": "https://github.com/grumpycoders/pcsx-redux",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux"
+    ],
+    "systemes": "PlayStation 1 (orienté développement)"
+  },
+  {
+    "slug": "pcsx2",
+    "nom": "PCSX2",
+    "famille": "PlayStation",
+    "site": "https://pcsx2.net/",
+    "depot": "https://github.com/PCSX2/pcsx2",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PlayStation 2"
+  },
+  {
+    "slug": "play",
+    "nom": "Play!",
+    "famille": "PlayStation",
+    "site": "https://purei.org/",
+    "depot": "https://github.com/jpd002/Play-",
+    "licence": "BSD-2-Clause",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "systemes": "PlayStation 2"
+  },
+  {
+    "slug": "ppsspp",
+    "nom": "PPSSPP",
+    "famille": "PlayStation",
+    "site": "https://www.ppsspp.org/",
+    "depot": "https://github.com/hrydgard/ppsspp",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "systemes": "PSP"
+  },
+  {
+    "slug": "rpcs3",
+    "nom": "RPCS3",
+    "famille": "PlayStation",
+    "site": "https://rpcs3.net/",
+    "depot": "https://github.com/RPCS3/rpcs3",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PlayStation 3"
+  },
+  {
+    "slug": "vita3k",
+    "nom": "Vita3K",
+    "famille": "PlayStation",
+    "site": "https://vita3k.org/",
+    "depot": "https://github.com/Vita3K/Vita3K",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "PlayStation Vita"
+  }
+]
