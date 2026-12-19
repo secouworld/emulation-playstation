@@ -15,6 +15,20 @@
     "systemes": "PlayStation 1"
   },
   {
+    "slug": "pcsx-rearmed",
+    "nom": "PCSX-ReARMed",
+    "famille": "PlayStation",
+    "site": "https://github.com/notaz/pcsx_rearmed",
+    "depot": "https://github.com/notaz/pcsx_rearmed",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Linux",
+      "via RetroArch",
+      "ARM"
+    ],
+    "systemes": "PlayStation 1 (optimisé ARM)"
+  },
+  {
     "slug": "pcsx-redux",
     "nom": "PCSX-Redux",
     "famille": "PlayStation",
@@ -86,6 +100,20 @@
       "macOS"
     ],
     "systemes": "PlayStation 3"
+  },
+  {
+    "slug": "shadps4",
+    "nom": "shadPS4",
+    "famille": "PlayStation",
+    "site": "https://shadps4.net/",
+    "depot": "https://github.com/shadps4-emu/shadPS4",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "PlayStation 4 (développement précoce)"
   },
   {
     "slug": "vita3k",
